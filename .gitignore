@@ -1,0 +1,87 @@
+
+# =================================
+# ENVIRONMENT VARIABLES & SECRETS
+# =================================
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# Firebase service account credentials
+**/serviceAccountKey*
+**/*serviceAccount*.json
+**/*firebase-adminsdk*.json
+
+# Credentials and secrets
+**/credentials/
+**/secrets/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# =================================
+# NODE MODULES
+# =================================
+**/node_modules/
+
+# =================================
+# BUILD FILES
+# =================================
+**/dist/
+**/build/
+**/.next/
+**/out/
+**/coverage/
+
+# =================================
+# FRONTEND
+# =================================
+**/.vite/
+**/.cache/
+
+# =================================
+# BACKEND & RUNTIME
+# =================================
+**/logs/
+**/tmp/
+**/temp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =================================
+# FIREBASE
+# =================================
+**/.firebase/
+**/firebase-debug.log
+**/firestore-debug.log
+**/ui-debug.log
+**/.runtimeconfig.json
+
+# =================================
+# DATABASE & GENERATED DATA
+# =================================
+**/uploads/
+**/generated/
+**/backups/
+**/*.sqlite
+**/*.db
+
+# =================================
+# EDITORS & OPERATING SYSTEM
+# =================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =================================
+# TEMPORARY FILES
+# =================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
